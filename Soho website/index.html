@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SOHŌ Lagos Lekki | Restaurant and cocktails in Lekki, Lagos</title>
+  <meta name="description" content="SOHŌ Lagos Lekki serves brunch, lunch, dinner, dessert and cocktails at 6A Ogbunike St, Lekki. See the menu and reserve a table.">
+  <link rel="icon" href="images/soho-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=3">
+  <script>document.documentElement.classList.add("js");</script>
+  <noscript><style>.intro{display:none}</style></noscript>
+</head>
+<body>
+  <div class="intro" id="intro">
+    <div class="intro-in">
+      <div class="intro-logo"><img src="images/soho-logo.png" alt="SOHŌ Lagos Lekki" width="700" height="284"></div>
+      <span class="intro-line"></span>
+      <p>Lekki, Lagos</p>
+    </div>
+    <button class="intro-skip" id="skip" type="button">Skip intro</button>
+  </div>
+  <header class="bar">
+    <div class="wrap">
+      <a class="logo" href="#top" aria-label="SOHŌ Lagos Lekki, back to top">
+        <img src="images/soho-logo.png" alt="SOHŌ logo" width="700" height="284">
+      </a>
+      <nav aria-label="Main">
+        <div class="links" id="links">
+          <a class="lnk" href="#about">About</a>
+          <a class="lnk" href="#menu">Menu</a>
+          <a class="lnk" href="#gallery">Gallery</a>
+          <a class="lnk" href="#reviews">Reviews</a>
+          <a class="lnk" href="#visit">Visit</a>
+          <a class="lnk only-m" href="#reserve">Reserve a table</a>
+        </div>
+        <button class="btn ghost" id="inBtn" type="button">Sign in</button>
+        <span class="hi" id="hi" hidden></span>
+        <button class="btn ghost" id="outBtn" type="button" hidden>Sign out</button>
+        <a class="btn dk" href="#reserve">Reserve</a>
+        <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="links" aria-label="Open menu"><span></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap hero-in">
+      <div class="copy">
+        <div class="plate tilt">
+          <img src="images/soho-logo.png" alt="SOHŌ Lagos Lekki restaurant logo" width="700" height="284">
+        </div>
+        <h1>Dinner, brunch and cocktails in Lekki.</h1>
+        <p class="lead">SOHŌ Lagos is a warm, upmarket restaurant on Ogbunike Street, Lekki. Come for a date night, a birthday celebration, a family lunch, or late-night food and cocktails, in a room of warm light and easy music with a kitchen that runs from breakfast to dessert.</p>
+        <div class="row">
+          <a class="btn gold" href="#reserve">Reserve a table</a>
+          <a class="btn line" href="#menu">See the menu</a>
+        </div>
+        <ul class="stats">
+          <li><strong>4.2 out of 5</strong><span>Google rating from 97 reviews</span></li>
+          <li><strong>₦30,000 to ₦40,000</strong><span>average spend per person</span></li>
+          <li><strong>Daily from 10 am</strong><span>brunch, lunch and dinner</span></li>
+        </ul>
+      </div>
+
+      <div class="scene" aria-hidden="false">
+        <div class="stage">
+          <figure class="card3 main"><img src="images/soho-arch-wall.jpg" width="619" height="1100" alt="The lit SOHŌ sign beside arched niches holding black clay pots"></figure>
+          <figure class="card3 c1"><img src="images/dish-rose-chicken-pasta.jpg" width="1100" height="1005" alt="Rose chicken pasta" loading="lazy"></figure>
+          <figure class="card3 c2"><img src="images/dish-jerk-wings.jpg" width="1005" height="1100" alt="Jerk wings with lime" loading="lazy"></figure>
+          <figure class="card3 c3"><img src="images/drink-strawberry-cocktail.jpg" width="1051" height="1100" alt="Frozen strawberry cocktail" loading="lazy"></figure>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section class="sec light" id="about">
+      <div class="wrap about">
+        <div class="arch ar"><img src="images/soho-interior.jpg" width="827" height="1100" alt="Inside SOHŌ Lagos: marble tables, walnut chairs and a lit wine wall" loading="lazy"></div>
+        <div>
+          <h2>Warm light, easy music, and a menu from breakfast to dessert.</h2>
+          <p>Guests describe SOHŌ as cosy, stylish and a little romantic, with warm earthy colours and music kept low enough to talk over. It suits a quiet dinner for two as well as a table of ten.</p>
+          <p>The kitchen serves tacos, pasta, burgers, seafood, grills and brunch, and the bar pours cocktails, wine and spirits.</p>
+          <ul class="chips"><li>Dine-in</li><li>Takeaway</li><li>Delivery</li><li>Catering</li><li>Late-night food</li><li>Free parking</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="menu">
+      <div class="wrap">
+        <h2>The menu</h2>
+        <p class="sub">Prices in Nigerian naira. Ask your server about cocktails, wine and desserts.</p>
+        <div class="tabs" id="tabs" role="group" aria-label="Menu categories"></div>
+        <div class="grid" id="grid"></div>
+      </div>
+    </section>
+
+    <section class="sec alt" id="gallery">
+      <div class="wrap">
+        <h2>From the kitchen and the bar</h2>
+        <p class="sub">Tap any photo to see it larger.</p>
+        <ul class="tiles">
+          <li><button class="tile" type="button" data-src="images/dish-rose-chicken-pasta.jpg" data-cap="Rose Chicken Pasta, ₦26,250"><span class="arch tl"><img src="images/dish-rose-chicken-pasta.jpg" width="1100" height="1005" alt="Creamy chicken penne pasta in a grey bowl with herbs and parmesan" loading="lazy"></span><span class="nm">Rose Chicken Pasta</span><span class="pr">₦26,250</span></button></li>
+          <li><button class="tile" type="button" data-src="images/dish-jerk-wings.jpg" data-cap="Jerk Wings, ₦16,000"><span class="arch tl"><img src="images/dish-jerk-wings.jpg" width="1005" height="1100" alt="Plate of dark glazed jerk chicken wings with lime wedges" loading="lazy"></span><span class="nm">Jerk Wings</span><span class="pr">₦16,000</span></button></li>
+          <li><button class="tile" type="button" data-src="images/dish-chicken-lollipops.jpg" data-cap="Crispy Lollipops, ₦12,500"><span class="arch tl"><img src="images/dish-chicken-lollipops.jpg" width="1065" height="1100" alt="Platter of glazed chicken lollipops with fresh herbs" loading="lazy"></span><span class="nm">Crispy Lollipops</span><span class="pr">₦12,500</span></button></li>
+          <li><button class="tile" type="button" data-src="images/dish-chicken-burger.jpg" data-cap="Crispy Chicken Burger, ₦20,500"><span class="arch tl"><img src="images/dish-chicken-burger.jpg" width="1100" height="880" alt="Crispy chicken burger with pickles, tomato and lettuce, served with fries" loading="lazy"></span><span class="nm">Crispy Chicken Burger</span><span class="pr">₦20,500</span></button></li>
+          <li><button class="tile" type="button" data-src="images/dish-oreo-french-toast.jpg" data-cap="Nutella Oreos French Toast, ₦18,000"><span class="arch tl"><img src="images/dish-oreo-french-toast.jpg" width="1100" height="880" alt="Stack of golden French toast with cream and crushed Oreo cookies" loading="lazy"></span><span class="nm">Nutella Oreos French Toast</span><span class="pr">₦18,000</span></button></li>
+          <li><button class="tile" type="button" data-src="images/dish-grilled-sea-bass.jpg" data-cap="Grilled Sea Bass, ₦53,500"><span class="arch tl"><img src="images/dish-grilled-sea-bass.jpg" width="1100" height="733" alt="Whole grilled sea bass with herb oil on slices of orange and lemon" loading="lazy"></span><span class="nm">Grilled Sea Bass</span><span class="pr">₦53,500</span></button></li>
+          <li><button class="tile" type="button" data-src="images/dish-quesadilla.jpg" data-cap="Grilled Quesadilla, Ask your server"><span class="arch tl"><img src="images/dish-quesadilla.jpg" width="1100" height="935" alt="Toasted chicken and cheese quesadilla wedges with cherry tomatoes and salsa" loading="lazy"></span><span class="nm">Grilled Quesadilla</span><span class="pr">Ask your server</span></button></li>
+          <li><button class="tile" type="button" data-src="images/drink-strawberry-cocktail.jpg" data-cap="Strawberry Cocktail, Ask the bar"><span class="arch tl"><img src="images/drink-strawberry-cocktail.jpg" width="1051" height="1100" alt="Frozen strawberry cocktail in a coupe glass with lime slices" loading="lazy"></span><span class="nm">Strawberry Cocktail</span><span class="pr">Ask the bar</span></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" id="reviews">
+      <div class="wrap">
+        <h2>What guests say</h2>
+        <p class="sub"><strong class="gold-t">4.2 out of 5</strong> from 97 Google reviews</p>
+        <div class="quotes">
+          <figure class="quote tilt lead2"><blockquote><p>I loved the atmosphere, the aesthetic, I was treated like royalty.</p></blockquote><figcaption>Eunice Joseph, Google review</figcaption></figure>
+          <figure class="quote tilt"><blockquote><p>Love the warm earthy colors used for the decoration. Light music playing. Not too loud so we could hear ourselves talk.</p></blockquote><figcaption>Rukayat Ani, Google review</figcaption></figure>
+          <figure class="quote tilt"><blockquote><p>The seafood linguine was delicious, packed with fresh flavors. The cocktails were well-crafted.</p></blockquote><figcaption>JJ Beauty, Google review</figcaption></figure>
+          <figure class="quote tilt"><blockquote><p>This was a beautiful, intimate dining experience.</p></blockquote><figcaption>Danny Canary, Google review</figcaption></figure>
+          <figure class="quote tilt"><blockquote><p>We celebrated our teenage son’s birthday there and it was a really lovely experience.</p></blockquote><figcaption>Ify Okafor, Google review</figcaption></figure>
+          <figure class="quote tilt"><blockquote><p>We went to celebrate our court wedding date and it was a fantastic experience.</p></blockquote><figcaption>Julius Ijie, Google review</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec alt" id="know">
+      <div class="wrap">
+        <h2>Good to know before you come</h2>
+        <p class="sub">Everything you need to plan your visit.</p>
+        <div class="know">
+          <div><h3>Meals</h3><p>Brunch, lunch, dinner and dessert. Small plates, quick bites and late-night food.</p></div>
+          <div><h3>Drinks</h3><p>Cocktails, wine, spirits and coffee, served from a bar on site.</p></div>
+          <div><h3>Atmosphere</h3><p>Casual, cosy, romantic, trendy and upmarket. Good for groups, and good for kids.</p></div>
+          <div><h3>Reservations</h3><p>Reservations are accepted, and recommended for dinner.</p></div>
+          <div><h3>Parking</h3><p>Free parking lot and free street parking, with plenty of space.</p></div>
+          <div><h3>Payment and access</h3><p>Credit cards, debit cards and mobile payments. Wheelchair-accessible toilet.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec light" id="reserve">
+      <div class="wrap">
+        <h2>Reserve a table</h2>
+        <p class="sub">Book online, message us on WhatsApp, or order delivery.</p>
+        <div class="row">
+          <a class="btn dk" href="https://www.reisty.com/soh%C5%8D/reservation" target="_blank" rel="noopener">Book on Reisty</a>
+          <a class="btn ghost" id="wa" href="#" target="_blank" rel="noopener">Message on WhatsApp</a>
+          <a class="btn ghost" href="https://glovoapp.com/ng/en/island-lagos/soho-lagos-los" target="_blank" rel="noopener">Order on Glovo</a>
+          <a class="btn ghost" href="tel:+2349168566725">Call 0916 856 6725</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="visit">
+      <div class="wrap vis">
+        <div>
+          <h2>Visit SOHŌ</h2>
+          <address>6A Ogbunike St<br>Eti-Osa, Lekki 105102<br>Lagos, Nigeria</address>
+          <ul class="hours">
+            <li><span>Monday to Thursday</span><span>10:00 am to 11:30 pm</span></li>
+            <li><span>Friday to Sunday</span><span>10:00 am to 12:00 am</span></li>
+          </ul>
+          <a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=6.4476033,3.4579066" target="_blank" rel="noopener">Get directions</a>
+        </div>
+        <div class="map">
+          <iframe title="Map of SOHŌ Lagos Lekki" src="https://www.google.com/maps?q=6.4476033,3.4579066&amp;z=16&amp;output=embed" loading="lazy" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span>SOHŌ Lagos Lekki, 6A Ogbunike St, Lekki, Lagos</span>
+      <span>Website concept by Ayomide Joseph Latif</span>
+    </div>
+  </footer>
+
+  <dialog id="auth" aria-label="Sign in or sign up">
+    <div class="box">
+      <button class="x" id="authClose" type="button" aria-label="Close">×</button>
+      <div class="mode">
+        <button type="button" class="on" data-t="in">Sign in</button>
+        <button type="button" data-t="up">Sign up</button>
+      </div>
+
+      <form id="fIn">
+        <label>Email <input id="inEmail" type="email" autocomplete="email" required></label>
+        <label>Password <input id="inPw" type="password" autocomplete="current-password" required></label>
+        <button class="btn gold" type="submit">Sign in</button>
+      </form>
+
+      <form id="fUp" hidden>
+        <label>Full name <input id="upName" type="text" autocomplete="name" required></label>
+        <label>Email <input id="upEmail" type="email" autocomplete="email" required></label>
+        <label>Password (6 or more characters) <input id="upPw" type="password" minlength="6" autocomplete="new-password" required></label>
+        <button class="btn gold" type="submit">Create account</button>
+      </form>
+
+      <p id="msg" role="status"></p>
+    </div>
+  </dialog>
+
+  <dialog id="lb" class="lb" aria-label="Photo viewer">
+    <button class="x" id="lbClose" type="button" aria-label="Close photo">×</button>
+    <img id="lbImg" src="" alt="">
+    <p id="lbCap"></p>
+  </dialog>
+
+  <script src="script.js?v=3"></script>
+</body>
+</html>
